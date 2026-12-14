@@ -1,0 +1,6 @@
+transaction_id,amount,channel,country,hour,failed_attempts,new_device,international
+TX-UPLOAD-001,120,UPI,India,14,0,false,false
+TX-UPLOAD-002,6500,Card,United States,2,4,true,true
+TX-UPLOAD-003,2300,Online,India,11,1,false,false
+TX-UPLOAD-004,890,Bank Transfer,Singapore,3,3,true,true
+TX-UPLOAD-005,75,UPI,India,18,0,false,false
